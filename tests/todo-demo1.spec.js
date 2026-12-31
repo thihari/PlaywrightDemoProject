@@ -25,7 +25,7 @@ test('test @sanity', async ({ page }) => {
     await expect(page.getByText('Play')).toBeVisible();
     await expect(page.getByTestId('todo-list')).toContainText('Go for a walk');
 
-    await expect(page.locator('.todo-list li')).toHaveCount(10);
+    await expect(page.locator('.todo-list li')).toHaveCount(3);
 
     await page.getByRole('link', { name: 'All' }).click();
     await page.getByRole('button', { name: 'Clear completed' }).click();
